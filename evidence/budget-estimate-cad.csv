@@ -1,0 +1,10 @@
+item,quantity,unit_cost_cad,estimated_total_cad
+U6 Enterprise active APs,13,379,4927
+U6 Enterprise spare AP,1,379,379
+Pro Max 24 PoE switch,1,1089,1089
+CloudKey+ controller,1,355,355
+Cabling and mounting allowance,1,650,650
+Self-hosted UniFi Network license,1,0,0
+Subtotal,,,7400
+HST (13 percent),,,962
+Total with HST,,,8362
