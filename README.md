@@ -113,6 +113,14 @@ Historical academic planning estimates, not current vendor quotes. Shipping, ins
 
 [Budget data](evidence/budget-estimate-cad.csv)
 
+## Reproducible budget validation
+
+```sh
+node scripts/validate-budget.mjs
+```
+
+The [JavaScript budget checker](scripts/validate-budget.mjs) is a new portfolio utility, not part of the original assignment. Its calculation was exercised on both published CSV files: CAD 7,400 subtotal, CAD 962 HST, CAD 8,362 total and all three AP estimates reconciled. A deliberately altered line total was rejected. The command-line wrapper and deployment itself were not run as part of this check. It does not retrieve market prices or verify wireless capacity.
+
 ## Phase 7 — Troubleshooting and acceptance planning
 
 | Potential issue | Diagnostic focus | Proposed acceptance evidence |
