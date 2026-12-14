@@ -155,3 +155,9 @@ Enterprise WLAN planning, requirements analysis, network topology design, vendor
 ## Scope and evidence limitations
 
 The original 10-page Word report and 14-slide presentation were reviewed. The public portfolio is a privacy-conscious adaptation rather than a copy of the original campus drawings. The diagrams represent the proposed logical network, not verified infrastructure. Vendor information and prices are historical assumptions from the original submission and were not revalidated. No installation, measured throughput, coverage guarantee or completed incident resolution is claimed.
+
+## Languages, tools and evidence status
+
+**Languages and file formats:** JavaScript (budget validation utility), CSV, Mermaid, Markdown.
+
+Academic design derived from a 10-page report and 14-slide presentation; five-VLAN policy and historic estimates are published. The offline budget function reconciled the three vendor totals and CAD 8,362 estimate and rejected a changed line. The utility is a review addition; no network deployment or RF measurements are claimed.
