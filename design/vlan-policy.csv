@@ -1,0 +1,6 @@
+role,vlan,proposed_authentication,access_policy
+Staff,10,WPA3-Enterprise / 802.1X,Permitted internal resources and internet
+Students,20,WPA3-Enterprise / 802.1X,Student resources and internet
+VoWi-Fi,30,Enterprise authentication / device policy,Voice services and WMM/QoS
+Guests,40,Encrypted guest SSID and captive portal,Internet only and client isolation
+Management,50,Administrator-only access,AP switch and controller management
