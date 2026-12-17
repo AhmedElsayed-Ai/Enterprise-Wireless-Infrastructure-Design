@@ -2,7 +2,7 @@
 
 **Ahmed Elsayed · triOS College · Advanced Network Technologies · September 2, 2026**
 
-[Ahmed Elsayed — Personal Website & Technical Portfolio](https://ahmedelsayed-ai.github.io/AhmedElsayed-Ai/)
+[Ahmed Elsayed — Personal Website & Technical Portfolio](https://ahmedelsayed.ca/)
 
 An academic infrastructure change proposal for a campus migrating from predominantly wired desktop and VoIP connectivity to a secure, scalable wireless network. The project combines requirements analysis, logical network design, identity-based access control, RF planning, vendor evaluation, cost estimation and a proposed troubleshooting and acceptance plan.
 
